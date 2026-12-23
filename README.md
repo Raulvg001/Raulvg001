@@ -1,16 +1,14 @@
-## Hi there 👋
+# Raúl Vara García
+Ingeniero Informático | Datos, IA generativa y mainframe IBM Z | Madrid
 
-<!--
-**Raulvg001/Raulvg001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Proyectos
+- **[PMO Copilot](https://github.com/Manueehh/curso-ia-generativa-agentic-llm-rag-alumnado/tree/equipo-manuel/equipos/plantilla_proyecto)** (equipo de 4): asistente con RAG y agentes para gestión de proyectos. LangGraph, Chroma, MCP, Streamlit.
+- **[Banco Mainframe](https://github.com/Raulvg001/Banco_Mainframe)**: simulador bancario en Python sobre Db2 for z/OS, con informes por JCL y z/OSMF.
+- **[SOM Colores](https://github.com/Raulvg001/som-colores)**: mapa de Kohonen desde cero con NumPy y app en PySide6.
+- **[NFL Analytics](https://github.com/Raulvg001/nfl_analytics)** (en desarrollo): app en Streamlit con datos de tracking.
+- **[Estudio de Spotify](https://github.com/Raulvg001/Spotify-Estudio)** (en desarrollo): limpieza y análisis de 114.000 registros.
 
-Here are some ideas to get you started:
+## Tecnologías
+Python, SQL, Java, scikit-learn, XGBoost, LangGraph, RAG, AWS, Docker, Git, Power BI, z/OS, JCL, Db2, CICS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://www.linkedin.com/in/ra%C3%BAl-vara-garc%C3%ADa) | raulvgrs@gmail.com
